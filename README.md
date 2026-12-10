@@ -4,6 +4,6 @@
 
 - Адреса: Луцьк, вул. Черняховського, 9
 - Телефон: +380 67 332 0047
-- Сайт: https://icestormss.github.io/avtoservis-08-lider-servis/
+- Сайт: https://icestormss.github.io/avtoservis-lider-servis/
 
 Один файл `index.html` + два фото в `img/`. Ніяких збірок і залежностей.
